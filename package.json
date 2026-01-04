@@ -1,0 +1,17 @@
+{
+  "name": "mini-elibrary",
+  "version": "1.0.0",
+  "description": "Aplikasi Perpustakaan Sederhana",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.22.1",
+    "mysql": "^2.18.1",
+    "mysql2": "^3.9.7"
+  }
+}

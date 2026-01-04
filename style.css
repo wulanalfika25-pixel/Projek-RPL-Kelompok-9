@@ -1,0 +1,76 @@
+:root {
+    --primary: #4a90e2;
+    --success: #2ecc71;
+    --danger: #e74c3c;
+    --dark: #2c3e50;
+    --light-bg: #f4f7f6;
+}
+
+/* Pengaturan dasar agar body setinggi layar */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background-color: var(--light-bg);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Container utama yang mengatur posisi tengah (Centering) */
+#mainWrapper {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+/* Kartu standar */
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* Desain Kartu Menu Utama */
+.menu-card {
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    border-color: var(--primary);
+}
+
+/* Tombol-tombol */
+.btn-primary { background-color: var(--primary); border: none; }
+.btn-success { background-color: var(--success); border: none; }
+.btn-danger { background-color: var(--danger); border: none; }
+
+/* Navbar untuk halaman dalam */
+.navbar-custom {
+    background: var(--dark);
+    color: white;
+    width: 100%;
+    padding: 15px 0;
+    margin-bottom: 20px;
+}
+
+.section-page {
+    display: none;
+    width: 100%;
+}
+
+/* Tabel agar terlihat bersih */
+.table {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
